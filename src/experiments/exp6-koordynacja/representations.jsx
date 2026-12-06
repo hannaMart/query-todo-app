@@ -11,18 +11,18 @@ const queryOptions = {
   refetchOnWindowFocus: false,
 };
 
-// Component A — полный список задач
+// Component A
 function TodoList() {
   const { data } = useQuery(queryOptions);
 
   return (
     <div>
-      <h3>Component A — Todo List</h3>
+      <h3>Komponent A - Todo List</h3>
 
       <ul>
         {data.todos.map((todo) => (
           <li key={todo.id}>
-            {todo.title} — {todo.completed ? "Done" : "Active"}
+            {todo.title} - {todo.completed ? "Completed" : "Active"}
           </li>
         ))}
       </ul>
@@ -30,20 +30,19 @@ function TodoList() {
   );
 }
 
-// Component B — общее количество задач
+// Component B
 function TodoTotal() {
   const { data } = useQuery(queryOptions);
 
   return (
     <div>
-      <h3>Component B — Total</h3>
-
-      <p>Total todos: {data.todos.length}</p>
+      <h3>Komponent B - Liczba zadań</h3>
+      <p>Liczba : {data.todos.length}</p>
     </div>
   );
 }
 
-// Component C — статистика задач
+// Component C
 function TodoStats() {
   const { data } = useQuery(queryOptions);
 
@@ -57,15 +56,14 @@ function TodoStats() {
 
   return (
     <div>
-      <h3>Component C — Statistics</h3>
-
+      <h3>Komponent C - Statystyka</h3>
       <p>Completed: {completed}</p>
       <p>Active: {active}</p>
     </div>
   );
 }
 
-// Главный компонент эксперимента
+
 export default function Representations() {
   const { isLoading, isError, error } = useQuery(queryOptions);
 
@@ -74,8 +72,7 @@ export default function Representations() {
 
   return (
     <div>
-      <h2>PB6b — Representations (React Query)</h2>
-
+      <h2>PB6 - Representations</h2>
       <TodoList />
       <TodoTotal />
       <TodoStats />

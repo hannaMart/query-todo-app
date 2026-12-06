@@ -56,20 +56,20 @@ function TodoAdd() {
       await mutateAsync(trimmedTitle);
       setTitle("");
     } catch {
-      // Ошибка отображается через состояние useMutation
+      //useMutation
     }
   }
 
   return (
     <div>
-      <h3>Component A — Add Todo</h3>
+      <h3>Komponent A — Dodaj Todo</h3>
 
       <form onSubmit={handleSubmit}>
         <input
           type="text"
           value={title}
           onChange={(event) => setTitle(event.target.value)}
-          placeholder="New todo"
+          placeholder="Nowe todo"
           disabled={isPending}
         />
 
@@ -77,7 +77,7 @@ function TodoAdd() {
           type="submit"
           disabled={isPending || !title.trim()}
         >
-          {isPending ? "Updating..." : "Add Todo"}
+          {isPending ? "Updating..." : "Dodaj Todo"}
         </button>
       </form>
 
@@ -86,18 +86,18 @@ function TodoAdd() {
   );
 }
 
-// Component B — полный список задач
+// Component B
 function TodoList() {
   const { data } = useQuery(queryOptions);
 
   return (
     <div>
-      <h3>Component B — Todo List</h3>
+      <h3>Komponent B — Lista zadań</h3>
 
       <ul>
         {data.todos.map((todo) => (
           <li key={todo.id}>
-            {todo.title} — {todo.completed ? "Done" : "Active"}
+            {todo.title} — {todo.completed ? "Completed" : "Active"}
           </li>
         ))}
       </ul>
@@ -105,7 +105,7 @@ function TodoList() {
   );
 }
 
-// Component C — количество и статистика
+// Component C
 function TodoStats() {
   const { data } = useQuery(queryOptions);
 
@@ -119,22 +119,21 @@ function TodoStats() {
 
   return (
     <div>
-      <h3>Component C — Statistics</h3>
+      <h3>Component C — Statystyka</h3>
 
-      <p>Total todos: {data.todos.length}</p>
+      <p>Wspólnie todos: {data.todos.length}</p>
       <p>Completed: {completed}</p>
       <p>Active: {active}</p>
     </div>
   );
 }
 
-// Главный компонент эксперимента
 export default function Update() {
   const queryClient = useQueryClient();
 
   const [ready, setReady] = useState(false);
 
-  // Восстановление исходного состояния перед проверкой
+  // Back to Initial State
   useEffect(() => {
     resetPb6Todos();
 
@@ -166,12 +165,9 @@ export default function Update() {
 
   return (
     <div>
-      <h2>PB6c — Update (React Query)</h2>
-
+      <h2>PB6 — Update</h2>
       <TodoAdd />
-
       <TodoList />
-
       <TodoStats />
     </div>
   );

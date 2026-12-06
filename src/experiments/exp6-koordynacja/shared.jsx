@@ -2,7 +2,7 @@ import { useQuery } from "@tanstack/react-query";
 
 import { fakeFetchPb6Todos } from "../../fakeServer/fakeAPI";
 
-// Каждый компонент самостоятельно использует useQuery
+// Each c-t uses useQuery
 function TodoList({ title }) {
   const { data, isLoading, isError, error } = useQuery({
     queryKey: ["pb6-todos"],
@@ -22,7 +22,7 @@ function TodoList({ title }) {
       <ul>
         {data.todos.map((todo) => (
           <li key={todo.id}>
-            {todo.title} — {todo.completed ? "Done" : "Active"}
+            {todo.title} — {todo.completed ? "Completed" : "Active"}
           </li>
         ))}
       </ul>
@@ -30,14 +30,12 @@ function TodoList({ title }) {
   );
 }
 
-// Главный компонент эксперимента
 export default function Shared() {
   return (
     <div>
-      <h2>PB6a — Shared (React Query)</h2>
-
-      <TodoList title="Component A" />
-      <TodoList title="Component B" />
+      <h2>PB6 — Współdzielenie danych</h2>
+      <TodoList title="Komponent A" />
+      <TodoList title="Komponent B" />
     </div>
   );
 }
