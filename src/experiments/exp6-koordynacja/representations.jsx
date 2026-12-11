@@ -17,7 +17,7 @@ function TodoList() {
 
   return (
     <div>
-      <h3>Komponent A - Todo List</h3>
+      <h3>Komponent A - Lista zadań</h3>
 
       <ul>
         {data.todos.map((todo) => (
@@ -72,7 +72,7 @@ export default function Representations() {
 
   return (
     <div>
-      <h2>PB6 - Representations</h2>
+      <h2>PB6 – Różne prezentacje wspólnych danych</h2>
       <TodoList />
       <TodoTotal />
       <TodoStats />

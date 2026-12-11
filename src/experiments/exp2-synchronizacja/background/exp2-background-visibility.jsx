@@ -45,24 +45,22 @@ export default function BackgroundVisibilityQuery() {
 
   return (
     <div className="page">
-      <h2>Background — Visibility</h2>
-
-      <p>Dane są aktualizowane po powrocie do karty przeglądarki.</p>
+      <h2>Aktualizacja danych w tle</h2>
 
       <div className="card">
         <div>
-          <b>Wersja danych:</b> {version ? `v${version}` : "—"}
+          <b>Wersja danych:</b> {version ? `v${version}` : "-"}
         </div>
 
         <div>
-          <b>Dane:</b> {data ? `${data.length} zadań` : "—"}
+          <b>Liczba zadań:</b> {data ? `${data.length}` : "-"}
         </div>
 
         {/* <div><b>isFetching:</b> {String(isFetching)}</div> commented as change "trom true to false" is immediate */}
 
         <div>
           <b>Ostatnia aktualizacja:</b>{" "}
-          {dataUpdatedAt ? formatTime(dataUpdatedAt) : "—"}
+          {dataUpdatedAt ? formatTime(dataUpdatedAt) : "-"}
         </div>
 
         <div>

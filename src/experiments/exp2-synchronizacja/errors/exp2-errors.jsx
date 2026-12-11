@@ -30,7 +30,7 @@ export default function Exp2ErrorsQuery() {
 
   return (
     <div className="page">
-      <h2>Errors / retry</h2>
+      <h2>Obsługa błędu</h2>
 
       <label>
         <input
@@ -42,7 +42,7 @@ export default function Exp2ErrorsQuery() {
       </label>
       <br />
       <button onClick={handleFetch} disabled={query.isFetching}>
-        Fetch
+        Pobierz
       </button>
 
       {query.isFetching && <div>Loading…</div>}
@@ -52,7 +52,7 @@ export default function Exp2ErrorsQuery() {
           <div style={{ color: "red" }}>Błąd: {query.error?.message}</div>
 
           <button onClick={handleFetch} disabled={query.isFetching}>
-            Retry
+            Ponów
           </button>
         </div>
       )}

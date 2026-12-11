@@ -50,7 +50,7 @@ export default function Exp3PageReturnQuery() {
         </>
       )}
 
-      <Link to="/exp3">← Powrót</Link>
+      <Link to="/exp3">←Wróć</Link>
     </div>
   );
 }

@@ -35,12 +35,7 @@ export default function Exp2BackgroundVisibilityDelayedQuery() {
 
   return (
     <div className="page">
-      <h2>Background — Visibility + Delayed</h2>
-
-      <p>
-        Aktualizacja danych po powrocie do karty
-        z opóźnieniem 3000 ms.
-      </p>
+      <h2>Aktualizacja w tle z opóźnieniem</h2>
 
       <div className="card">
         <div>
@@ -48,7 +43,7 @@ export default function Exp2BackgroundVisibilityDelayedQuery() {
         </div>
 
         <div>
-          <b>Wersja odpowiedzi:</b> {data?.version ?? "—"}
+          <b>Wersja odpowiedzi:</b> {data?.version ?? "-"}
         </div>
 
         <div>

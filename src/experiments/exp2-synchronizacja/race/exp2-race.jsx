@@ -17,7 +17,7 @@ export default function Exp2Race() {
 
   return (
     <div style={{ padding: 16 }}>
-      <h2>Exp2 — race condition (query)</h2>
+      <h2>Wyścig zapytań</h2>
 
       <div style={{ marginBottom: 12 }}>
 <button className={filter === "all" ? "active" : ""} onClick={() => setFilter("all")}>all</button>
@@ -34,7 +34,7 @@ export default function Exp2Race() {
       {data && (
         <div>
           <p>
-            Odpowiedż dla filtra: <b>{data.filter}</b> (delay: {data.delay} ms)
+            Odpowiedż dla filtra: <b>{data.filter}</b> (opóźnienie: {data.delay} ms)
           </p>
 
           <ul>
