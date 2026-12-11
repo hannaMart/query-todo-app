@@ -66,13 +66,13 @@ export default function Exp2ErrorsLoadingQuery() {
   return (
     <div className="page">
       <h2>Kontrola stanu ładowania</h2>
-{/* 
-      <p>
+
+      {/* <p>
         React Query zarządza stanem wykonywania zapytania.
         Sprawdzamy zachowanie loading w tych samych sytuacjach
         co w Manual.
-      </p> */}
-      {/* <h3>1. Loading znika po zakończeniu pobierania</h3>
+      </p>  */}
+       <h3>1. Loading znika po zakończeniu pobierania</h3>
 
       <label>
         <input
@@ -121,7 +121,7 @@ export default function Exp2ErrorsLoadingQuery() {
         </ul>
       )}
 
-      <hr /> */}
+      <hr /> 
 
       <h3>2. Loading pojawia się podczas ponownego pobierania</h3>
 
